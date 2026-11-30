@@ -163,8 +163,18 @@ https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
 https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/1gazy6.png" group-title="Family", English Club
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS Test $
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 1 Test $
 http://1.sharkpro.ink/live/0618103673/3939354527/834442.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 2 Test $
+http://1.sharkpro.ink/live/0618103673/3939354527/834438.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 3 Test $
+http://1.sharkpro.ink/live/0618103673/3939354527/834434.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 4 Test $
+http://1.sharkpro.ink/live/0618103673/3939354527/834429.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 5 Test $
+http://1.sharkpro.ink/live/0618103673/3939354527/834426.m3u8
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS Test $
+http://1.sharkpro.ink/live/0618103673/3939354527/834444.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE
 http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236877.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", Starz Play SPORT 1
