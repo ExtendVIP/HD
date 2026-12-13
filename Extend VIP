@@ -121,6 +121,8 @@ http://r5.tarat.com:8146/index.html/stream
 http://r7.tarat.com:8030/stream
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/elkhse.webp" group-title="Family", Almajd
 http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/1684.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/ik9nxf.png" group-title="Family", Ajaweed
+http://wans8k.shop:8080/3wZR7vNK7S/H54YxMGtF7/1349
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/1gazy6.png" group-title="Family", Makkah
 https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/1gazy6.png" group-title="Family", Asharq Discovery
