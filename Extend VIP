@@ -165,26 +165,6 @@ https://all3media-homes-under-the-hammer-1-au.samsung.wurl.tv/playlist.m3u8
 https://linear-458.frequency.stream/dist/xumo/458/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/1gazy6.png" group-title="Family", English Club
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 2 $
-#EXTVLCOPT:http-user-agent=Lavf/58.76.100
-#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
-http://1.sharkpro.ink/live/0618103673/3939354527/834438.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 3 $
-#EXTVLCOPT:http-user-agent=Lavf/58.76.100
-#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
-http://1.sharkpro.ink/live/0618103673/3939354527/834434.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 4 $
-#EXTVLCOPT:http-user-agent=Lavf/58.76.100
-#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
-http://1.sharkpro.ink/live/0618103673/3939354527/834429.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 5 $
-#EXTVLCOPT:http-user-agent=Lavf/58.76.100
-#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
-http://1.sharkpro.ink/live/0618103673/3939354527/834426.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS $
-#EXTVLCOPT:http-user-agent=Lavf/58.76.100
-#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
-http://1.sharkpro.ink/live/0618103673/3939354527/834444.ts
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS Test
 http://s.otbnver.club/live/nova10457/52914018247/410706.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS Test 1
@@ -231,11 +211,31 @@ https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischannel
 https://amg01935-amg01935c1-amgplt0165.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", Horse TV $
 https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS Test
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS Test
 #EXTVLCOPT:http-user-agent=TiviMate/4.7.0 (Linux; Android 11)
 #EXTHTTP:{"User-Agent":"TiviMate/4.7.0 (Linux; Android 11)"}
 http://1.sharkpro.ink/live/0618103673/3939354527/834442.m3u
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 1 $
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS 1 $
 #EXTVLCOPT:http-user-agent=Lavf/58.76.100
 #EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
 http://1.sharkpro.ink/live/0618103673/3939354527/834442.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS 2 $
+#EXTVLCOPT:http-user-agent=Lavf/58.76.100
+#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
+http://1.sharkpro.ink/live/0618103673/3939354527/834438.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS 3 $
+#EXTVLCOPT:http-user-agent=Lavf/58.76.100
+#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
+http://1.sharkpro.ink/live/0618103673/3939354527/834434.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS 4 $
+#EXTVLCOPT:http-user-agent=Lavf/58.76.100
+#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
+http://1.sharkpro.ink/live/0618103673/3939354527/834429.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS 5 $
+#EXTVLCOPT:http-user-agent=Lavf/58.76.100
+#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
+http://1.sharkpro.ink/live/0618103673/3939354527/834426.ts
+#EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SOLO", SOLO SPORTS $
+#EXTVLCOPT:http-user-agent=Lavf/58.76.100
+#EXTHTTP:{"User-Agent":"Lavf/58.76.100"}
+http://1.sharkpro.ink/live/0618103673/3939354527/834444.ts
