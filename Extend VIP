@@ -42,8 +42,6 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TTAGFHG.png" group-title="Family", MBC Bollywood
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Family", MBC Action
-http://vlcdc.org/live/lYG1EKR6m8/uXcRu8sQ2S/507.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/OWZAghw.png" group-title="Family", MBC Action.
 http://s.otbnver.club/live/nova10457/52914018247/1644.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cTLj7Yt.png" group-title="Family", Aflam
 https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
@@ -191,22 +189,6 @@ http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/tracks-v1a1/mono.ts.
 http://s.otbnver.club/live/nova10457/52914018247/410706.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS 1 Test
 http://foxbleu-cdn.com//live/e8:aa:cb:c4:bf:92/aMzpeeG/78378.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", Play SPORT 1 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236874.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", Play SPORT 2 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236873.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", Play SPORT 3 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236872.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", SHASHA SPORT Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236891.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", SHASHA SPORT 2 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236893.m3u8
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS sh Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236876.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS sh 1 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236877.ts
-#EXTINF:-1 tvg-logo="https://files.catbox.moe/uv4b5n.png" group-title="SPORTS", LIVE SPORTS sh 2 Test
-http://ntr.paixif.com/live/QQFY2N99/JXW7nGsg/1236875.ts
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 1 Test
 http://1.sharkpro.ink/live/0618103673/3939354527/834442.ts.m3u8.ts.m3u8
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/7iiiy1.jpeg" group-title="SPORTS", SOLO SPORTS 2 Test
